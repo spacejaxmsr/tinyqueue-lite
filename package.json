@@ -1,11 +1,38 @@
 {
   "name": "tinyqueue-lite",
   "version": "0.1.0",
-  "private": true,
-  "description": "A bounded FIFO queue for asynchronous Node.js tasks",
+  "description": "A zero-dependency FIFO task queue for Node.js with bounded concurrency, backpressure and AbortSignal support",
   "type": "module",
-  "exports": "./index.js",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
   "engines": { "node": ">=20.5.0" },
   "scripts": { "test": "node --test" },
+  "keywords": [
+    "queue",
+    "task-queue",
+    "concurrency",
+    "limit",
+    "backpressure",
+    "abortsignal",
+    "promise",
+    "async",
+    "fifo",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spacejaxmsr/tinyqueue-lite.git"
+  },
+  "bugs": { "url": "https://github.com/spacejaxmsr/tinyqueue-lite/issues" },
+  "homepage": "https://github.com/spacejaxmsr/tinyqueue-lite#readme",
   "license": "MIT"
 }
