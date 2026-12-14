@@ -1,0 +1,11 @@
+{
+  "name": "tinyqueue-lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A bounded FIFO queue for asynchronous Node.js tasks",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": { "node": ">=20.5.0" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
